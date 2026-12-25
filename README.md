@@ -26,6 +26,12 @@ Claude Code Agent Farm is a powerful orchestration framework that runs multiple 
 - 🛠️ **Development Setup**: 24 integrated tool installation scripts and pre-flight verification
 - 🎯 **Smart Controls**: Graceful shutdown with force-kill on double Ctrl+C within 3 seconds
 
+### Related skill
+
+The [multi-agent swarm skill](https://jeffreys-skills.md/skills/multi-agent-swarm-workflow?utm_source=github&utm_campaign=claude_code_agent_farm) on Jeffrey's Skills.md teaches coding agents to work as a swarm
+with ntm, Agent Mail and Beads: marching orders, picking tasks and quality review rounds.
+It needs a paid subscription; the agent farm works without it.
+
 ## 📋 Prerequisites
 
 - **Python 3.13+** (managed by `uv`)
